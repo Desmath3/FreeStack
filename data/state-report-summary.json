@@ -1,24 +1,24 @@
 {
-  "totalOffers": 8542,
+  "totalOffers": 8544,
   "verifiedCount": 8345,
-  "needsReviewCount": 197,
+  "needsReviewCount": 199,
   "cardRequiredCounts": {
-    "not_required": 8484,
+    "not_required": 8486,
     "required": 27,
     "unknown": 31
   },
   "phoneCounts": {
     "not_required": 0,
     "required": 2,
-    "unknown": 8540
+    "unknown": 8542
   },
   "kycCounts": {
     "not_required": 0,
     "required": 8,
-    "unknown": 8534
+    "unknown": 8536
   },
   "evidenceTypeCounts": {
-    "pricing_doc": 193,
+    "pricing_doc": 195,
     "docs": 1040,
     "github_repo": 7254,
     "other": 55
@@ -69,10 +69,10 @@
     {
       "slug": "mcp",
       "name": "MCP",
-      "total": 5009,
+      "total": 5010,
       "verified": 5009,
-      "needsReview": 0,
-      "noCard": 5004
+      "needsReview": 1,
+      "noCard": 5005
     },
     {
       "slug": "apis-integrations",
@@ -109,10 +109,10 @@
     {
       "slug": "developer-tools",
       "name": "Developer Tools",
-      "total": 152,
+      "total": 153,
       "verified": 152,
-      "needsReview": 0,
-      "noCard": 133
+      "needsReview": 1,
+      "noCard": 134
     },
     {
       "slug": "learning",

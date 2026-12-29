@@ -1,0 +1,176 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "logbrew-mcp-server",
+    "name": "LogBrew MCP Server",
+    "slug": "logbrew-mcp-server",
+    "provider": "LogBrew",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "mcp",
+    "subcategory": "Monitoring",
+    "resource_type": "mcp_server",
+    "pricing_model": "free_tier",
+    "tags": [
+      "mcp",
+      "official-mcp",
+      "remote-mcp",
+      "observability",
+      "monitoring",
+      "error-tracking",
+      "logging",
+      "tracing",
+      "opentelemetry",
+      "ai-agents"
+    ]
+  },
+  "description": "Official Apache-2.0 hosted MCP server for LogBrew at https://logbrew.co/mcp over Streamable HTTP with OAuth (read and optional write scopes) or project read keys. Connects Claude Code, Codex, Cursor, Windsurf, Gemini CLI, OpenCode, and any MCP client to production errors, logs, traces, metrics, releases, and product analytics.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Hosted MCP server access",
+        "value": "Included on Free tier (Apache-2.0)",
+        "period": "ongoing"
+      },
+      {
+        "name": "Errors",
+        "value": "100,000",
+        "period": "per month"
+      },
+      {
+        "name": "Logs and actions",
+        "value": "50 GB",
+        "period": "per month"
+      },
+      {
+        "name": "App metrics",
+        "value": "50 GB",
+        "period": "per month"
+      },
+      {
+        "name": "Trace spans",
+        "value": "50 million",
+        "period": "per month"
+      },
+      {
+        "name": "Telemetry retention",
+        "value": "30 days",
+        "period": "rolling"
+      },
+      {
+        "name": "Team members and projects",
+        "value": "Unlimited",
+        "period": "ongoing"
+      }
+    ],
+    "requirements": {
+      "account_required": "required",
+      "card_required": "not_required",
+      "payment_method_notes": "Sign in with GitHub, GitLab, Bitbucket, or Google. The Free plan needs no card."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Write operations require a separately granted OAuth write scope; /mcp/readonly restricts clients to read-only operations.",
+      "Each telemetry meter warns at 80% and pauses only that signal at the monthly Free limit until reset, with no overage charges.",
+      "Requires a LogBrew account and approved project access via OAuth or a project read key."
+    ]
+  },
+  "eligibility": {
+    "student_access": "eligible",
+    "regions": [
+      "Global"
+    ],
+    "conditions": "All account data, project data, telemetry, uploaded files, and backups are stored in the EU on every plan."
+  },
+  "links": {
+    "official": "https://logbrew.co/en/mcp-server",
+    "signup": "https://logbrew.co/en/pricing",
+    "documentation": "https://docs.logbrew.co/guides/mcp",
+    "pricing": "https://logbrew.co/en/pricing"
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "src-logbrew-mcp-docs",
+        "url": "https://docs.logbrew.co/guides/mcp",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-29",
+        "title": "Hosted MCP for Claude Code, Grok Build, Codex - LogBrew"
+      },
+      {
+        "id": "src-logbrew-mcp-repo",
+        "url": "https://github.com/LogBrewCo/mcp",
+        "source_type": "official_repo",
+        "checked_at": "2026-12-29",
+        "title": "LogBrewCo/mcp repository"
+      },
+      {
+        "id": "src-logbrew-pricing",
+        "url": "https://logbrew.co/en/pricing",
+        "source_type": "official_pricing",
+        "checked_at": "2026-12-29",
+        "title": "LogBrew pricing plans"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "src-logbrew-mcp-docs",
+        "field_path": "description",
+        "quote": "LogBrew has a hosted MCP server at https://logbrew.co/mcp. An AI agent that connects to it can read issues, logs, traces, spans, metrics, actions, releases, and product analytics from the projects that you approve.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-logbrew-mcp-docs",
+        "field_path": "access.restrictions",
+        "quote": "The agent can only read, unless you also allow changes. With changes allowed, it can triage issues and set up projects.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-logbrew-mcp-repo",
+        "field_path": "access.free_limits",
+        "quote": "Every account starts with a generous free tier, no card needed: 100,000 errors, 50 GB of logs and actions, 50 GB of app metrics, 50 million trace spans per month, 30-day retention, and unlimited team members and projects.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-logbrew-pricing",
+        "field_path": "access.requirements.card_required",
+        "quote": "No. Sign in with GitHub, GitLab, Bitbucket, or Google. The Free plan needs no card. You add one only to start Pro, Business, or the Pro trial.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-logbrew-pricing",
+        "field_path": "access.restrictions",
+        "quote": "Each meter warns at 80%. At the limit, only that signal pauses until the monthly reset. You never pay overages.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "src-logbrew-pricing",
+        "field_path": "eligibility.conditions",
+        "quote": "Account data, project data, telemetry, uploaded files, and backups are stored in the EU on every plan.",
+        "confidence": "high",
+        "notes": null
+      }
+    ]
+  },
+  "verification": {
+    "status": "needs_review",
+    "last_verified_at": null,
+    "notes": "Submitted by the LogBrew team on 2026-12-29 against live MCP docs, GitHub repo, and pricing page; awaiting maintainer verification."
+  },
+  "metadata": {
+    "created_at": "2026-12-29",
+    "updated_at": "2026-12-29",
+    "featured": false,
+    "contributor": "furkanerday"
+  }
+}
