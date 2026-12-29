@@ -1,0 +1,185 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "viewtrace-camera-control-lab",
+    "name": "ViewTrace",
+    "slug": "viewtrace-camera-control-lab",
+    "provider": "ALTERLK",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "learning",
+    "subcategory": "Interactive Visualizers, Math & CS Sandboxes",
+    "resource_type": "practice",
+    "pricing_model": "open_source",
+    "tags": [
+      "vision-language-models",
+      "camera-control",
+      "computer-vision",
+      "unreal-engine",
+      "interactive",
+      "open-source"
+    ]
+  },
+  "description": "Step through two camera controllers side by side in Unreal Engine recordings. Compare where each controller aims and whether it takes the photo before it runs out of moves.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Data replay",
+        "value": 256,
+        "period": "paired runs"
+      },
+      {
+        "name": "Original frames",
+        "value": 7,
+        "period": "pairs with original camera JPEGs"
+      },
+      {
+        "name": "Decision budget",
+        "value": 4,
+        "period": "moves per task"
+      }
+    ],
+    "requirements": {
+      "account_required": "not_required",
+      "card_required": "unknown",
+      "payment_method_notes": "The README says \"For offline use, docs/inspect.html has everything in one file (download).\" It does not mention payment cards."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "The viewer replays saved decisions and does not run new model inference.",
+      "All recordings come from one Unreal Engine map."
+    ]
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": null
+  },
+  "links": {
+    "official": "https://alterlk.github.io/viewtrace/",
+    "signup": null,
+    "documentation": "https://github.com/ALTERLK/viewtrace/blob/main/RUNBOOK.md#rebuild-the-two-camera-views",
+    "pricing": null
+  },
+  "learning": {
+    "format": "practice",
+    "difficulty": "intermediate",
+    "topics": [
+      "Camera control",
+      "Vision-language models",
+      "Computer vision",
+      "Unreal Engine"
+    ],
+    "language": "English"
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "viewtrace-page",
+        "url": "https://alterlk.github.io/viewtrace/",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-29"
+      },
+      {
+        "id": "viewtrace-readme",
+        "url": "https://github.com/ALTERLK/viewtrace",
+        "source_type": "official_repo",
+        "checked_at": "2026-12-29"
+      },
+      {
+        "id": "viewtrace-runbook",
+        "url": "https://github.com/ALTERLK/viewtrace/blob/main/RUNBOOK.md#rebuild-the-two-camera-views",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-29"
+      },
+      {
+        "id": "viewtrace-license",
+        "url": "https://github.com/ALTERLK/viewtrace/blob/main/LICENSE",
+        "source_type": "official_repo",
+        "checked_at": "2026-12-29"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "viewtrace-license",
+        "field_path": "classification.pricing_model",
+        "quote": "MIT License",
+        "confidence": "high",
+        "notes": "Applies to the project code."
+      },
+      {
+        "source_id": "viewtrace-readme",
+        "field_path": "access.free_limits[0]",
+        "quote": "Data replay covers all 256 pairs.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "viewtrace-runbook",
+        "field_path": "access.free_limits[1]",
+        "quote": "Original frames shows the 44 model-input JPEGs saved for seven paired cases.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "viewtrace-readme",
+        "field_path": "access.free_limits[2]",
+        "quote": "It has four moves. Scanning, aiming and pressing the shutter each cost one, so a camera can find the object and still run out of time.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "viewtrace-runbook",
+        "field_path": "access.requirements.account_required",
+        "quote": "Open docs/inspect.html for a self-contained offline viewer, or serve docs/ from a local web server.",
+        "confidence": "high",
+        "notes": "The offline file opens locally without a sign-in."
+      },
+      {
+        "source_id": "viewtrace-readme",
+        "field_path": "access.requirements.card_required",
+        "quote": "For offline use, docs/inspect.html has everything in one file (download).",
+        "confidence": "high",
+        "notes": "The project documents a self-contained offline viewer. Its documentation does not explicitly mention payment cards."
+      },
+      {
+        "source_id": "viewtrace-page",
+        "field_path": "access.restrictions[0]",
+        "quote": "Compare seven pairs of original camera views and replay 256 pairs of recorded decisions and engine masks from Unreal Engine.",
+        "confidence": "high",
+        "notes": "The interactive viewer steps through saved outputs."
+      },
+      {
+        "source_id": "viewtrace-readme",
+        "field_path": "access.restrictions[1]",
+        "quote": "Test and development used different anchor objects in one map.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "viewtrace-readme",
+        "field_path": "description",
+        "quote": "Both runs of a pair start from the same pose with the same model. Only the turning rule changes.",
+        "confidence": "high",
+        "notes": null
+      }
+    ]
+  },
+  "verification": {
+    "status": "needs_review",
+    "last_verified_at": null,
+    "notes": "Submitted by the ViewTrace author for editorial review. The limits describe the recorded examples available for replay."
+  },
+  "metadata": {
+    "created_at": "2026-12-29",
+    "updated_at": "2026-12-29",
+    "evidence_type": "github_repo",
+    "featured": false,
+    "contributor": "ALTERLK"
+  }
+}

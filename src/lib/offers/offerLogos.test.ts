@@ -493,24 +493,25 @@ test('Student Benefits category contains 108 verified offers across 10 subcatego
   );
 });
 
-test('Learning & Study Materials category contains 120 verified offers across 10 subcategories ordered from Most Popular to Least Popular by default', async () => {
+test('Learning & Study Materials category contains 120 verified offers and one pending review across 10 subcategories ordered from Most Popular to Least Popular by default', async () => {
   const { filterAndSortOffers, DEFAULT_FILTER_STATE } = await import('../filters/filterOffers');
   const offers = loadOffersFromDisk();
   const learningOffers = offers.filter((o) => o.classification.category === 'learning');
 
   assert.equal(
-    learningOffers.length,
-    120,
-    `Expected 120 verified Learning & Study Materials offers, found ${learningOffers.length}`
+    learningOffers.filter((offer) => offer.verification.status === 'verified').length,
+    120
+  );
+  assert.equal(learningOffers.length, 121);
+  assert.deepEqual(
+    learningOffers
+      .filter((offer) => offer.verification.status === 'needs_review')
+      .map((offer) => offer.identity.slug),
+    ['viewtrace-camera-control-lab']
   );
 
   const subcategories = new Set<string>();
   for (const offer of learningOffers) {
-    assert.equal(
-      offer.verification.status,
-      'verified',
-      `Learning & Study Materials offer ${offer.identity.slug} must be verified`
-    );
     subcategories.add(offer.classification.subcategory);
     assert.ok(
       resolveOfferBrandLogoSrc(offer),
@@ -553,7 +554,7 @@ test('Learning & Study Materials category contains 120 verified offers across 10
 
   assert.equal(
     defaultSorted[defaultSorted.length - 1].identity.slug,
-    'codingkit-docker-tutorial',
-    'Least popular Learning & Study Materials offer in the curated 120-item popularity sequence must appear at the bottom (#120)'
+    'viewtrace-camera-control-lab',
+    'The last entry in the curated learning sequence must appear at the bottom'
   );
 });
