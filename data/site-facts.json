@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "lastAudited": "2026-12-28",
+  "lastAudited": "2026-12-29",
   "scheduledLaunch": {
     "date": "2026-12-16",
     "timeIST": "14:30",
@@ -29,9 +29,9 @@
   },
   "catalogMetrics": {
     "totalOffers": 8542,
-    "verifiedOffers": 8344,
+    "verifiedOffers": 8345,
     "verifiedPercent": 97.7,
-    "needsReviewOffers": 198,
+    "needsReviewOffers": 197,
     "unverifiedOffers": 0,
     "trialOnlyOffers": 0,
     "noCreditCardOffers": 8484,

@@ -127,6 +127,7 @@ const WATCHLIST_PATHS = [
   '/offer/zipline-github-actions-runners',
   '/offer/equibles-financial-data-api',
   '/offer/agent-parts-directory-api',
+  '/offer/viewtrace-camera-control-lab',
 ] as const;
 
 interface LogEntry {

@@ -171,9 +171,9 @@
     ]
   },
   "verification": {
-    "status": "needs_review",
-    "last_verified_at": null,
-    "notes": "Submitted by the ViewTrace author for editorial review. The limits describe the recorded examples available for replay."
+    "status": "verified",
+    "last_verified_at": "2026-12-29",
+    "notes": "Submitted by the ViewTrace author (PR #184) and promoted after maintainer live-check on 2026-12-29: all 9 quoted claims confirmed verbatim across alterlk.github.io/viewtrace/, README.md, RUNBOOK.md (#rebuild-the-two-camera-views), and MIT LICENSE; SVG logo matches live favicon (351 B); card_required stays unknown because docs do not mention payment cards."
   },
   "metadata": {
     "created_at": "2026-12-29",

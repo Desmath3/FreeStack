@@ -1,7 +1,7 @@
 {
   "totalOffers": 8542,
-  "verifiedCount": 8344,
-  "needsReviewCount": 198,
+  "verifiedCount": 8345,
+  "needsReviewCount": 197,
   "cardRequiredCounts": {
     "not_required": 8484,
     "required": 27,
@@ -118,8 +118,8 @@
       "slug": "learning",
       "name": "Learning & Study Materials",
       "total": 121,
-      "verified": 120,
-      "needsReview": 1,
+      "verified": 121,
+      "needsReview": 0,
       "noCard": 119
     },
     {
@@ -147,5 +147,5 @@
       "noCard": 133
     }
   ],
-  "latestVerifiedAt": "2026-12-28"
+  "latestVerifiedAt": "2026-12-29"
 }
