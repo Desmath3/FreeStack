@@ -3,7 +3,7 @@
   "verifiedCount": 8345,
   "needsReviewCount": 198,
   "cardRequiredCounts": {
-    "not_required": 8484,
+    "not_required": 8485,
     "required": 27,
     "unknown": 32
   },
@@ -69,10 +69,10 @@
     {
       "slug": "mcp",
       "name": "MCP",
-      "total": 5009,
+      "total": 5010,
       "verified": 5009,
-      "needsReview": 0,
-      "noCard": 5004
+      "needsReview": 1,
+      "noCard": 5005
     },
     {
       "slug": "apis-integrations",

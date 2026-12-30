@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "socialfetch-mcp-server",
+    "name": "Social Fetch",
+    "slug": "socialfetch-mcp-server",
+    "provider": "Social Freak Ltd",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "mcp",
+    "subcategory": "Social Media",
+    "resource_type": "mcp_server",
+    "pricing_model": "free_credits",
+    "tags": [
+      "mcp",
+      "social-media",
+      "oauth",
+      "scope:remote"
+    ]
+  },
+  "description": "A pay as you go API for public posts, profiles, comments and transcripts from TikTok, Instagram, YouTube, X, Reddit and LinkedIn. AI agents can connect through the hosted MCP server at https://api.socialfetch.dev/mcp, or developers can use the REST API or the TypeScript SDK.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Free credits",
+        "value": "100 credits",
+        "period": "on signup"
+      }
+    ],
+    "requirements": {
+      "account_required": "required",
+      "card_required": "not_required",
+      "payment_method_notes": "New accounts get 100 free credits with no card."
+    },
+    "validity": {
+      "type": "credit_based",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Social Fetch covers public content only.",
+      "A lookup that ends in not_found, private or restricted still costs credits."
+    ]
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": null
+  },
+  "links": {
+    "official": "https://www.socialfetch.dev",
+    "signup": "https://app.socialfetch.dev/signup",
+    "documentation": "https://www.socialfetch.dev/docs/integrations/mcp",
+    "pricing": "https://www.socialfetch.dev/pricing"
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "socialfetch-facts",
+        "url": "https://www.socialfetch.dev/facts",
+        "source_type": "official_pricing",
+        "checked_at": "2026-12-30"
+      },
+      {
+        "id": "socialfetch-mcp",
+        "url": "https://www.socialfetch.dev/mcp",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-30"
+      },
+      {
+        "id": "socialfetch-repo",
+        "url": "https://github.com/social-freak-ltd/socialfetch-mcp",
+        "source_type": "official_repo",
+        "checked_at": "2026-12-30"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "socialfetch-facts",
+        "field_path": "description",
+        "quote": "Social Fetch is a unified public social media data API and hosted MCP server operated by Social Freak Ltd.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "socialfetch-facts",
+        "field_path": "classification.pricing_model",
+        "quote": "100 free credits (no credit card required)",
+        "confidence": "high"
+      },
+      {
+        "source_id": "socialfetch-facts",
+        "field_path": "access.free_limits",
+        "quote": "100 free credits (no credit card required)",
+        "confidence": "high"
+      },
+      {
+        "source_id": "socialfetch-facts",
+        "field_path": "access.requirements.card_required",
+        "quote": "100 free credits (no credit card required)",
+        "confidence": "high"
+      },
+      {
+        "source_id": "socialfetch-mcp",
+        "field_path": "access.free_limits",
+        "quote": "Start with 100 free credits, no card.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "socialfetch-facts",
+        "field_path": "access.requirements.account_required",
+        "quote": "New accounts receive 100 free credits (no card)",
+        "confidence": "high"
+      },
+      {
+        "source_id": "socialfetch-mcp",
+        "field_path": "classification.tags",
+        "quote": "OAuth is the default",
+        "confidence": "high"
+      },
+      {
+        "source_id": "socialfetch-repo",
+        "field_path": "links.documentation",
+        "quote": "Most clients connect to that hosted Streamable HTTP endpoint and sign in with OAuth in the browser.",
+        "confidence": "high"
+      },
+      {
+        "source_id": "socialfetch-facts",
+        "field_path": "access.restrictions",
+        "quote": "No access to private, locked, or login-gated accounts or DMs",
+        "confidence": "high"
+      },
+      {
+        "source_id": "socialfetch-facts",
+        "field_path": "access.restrictions",
+        "quote": "Completed lookups returning not_found or private are billed normally.",
+        "confidence": "high"
+      }
+    ]
+  },
+  "verification": {
+    "status": "needs_review",
+    "last_verified_at": null,
+    "notes": "Submitted by Social Fetch. Awaiting maintainer review."
+  },
+  "metadata": {
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30"
+  }
+}
