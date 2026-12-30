@@ -35,8 +35,14 @@
       "card_required": "not_required",
       "payment_method_notes": "No account, API key or payment information needed for the public tools."
     },
-    "validity": "ongoing",
-    "restrictions": "Read-only research data; live trading execution is disabled. Paid tiers cover private datasets and backtesting services outside the public MCP."
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Read-only research data; live trading execution is disabled. Paid tiers cover private datasets and backtesting services outside the public MCP."
+    ]
   },
   "eligibility": {
     "student_access": "eligible",
