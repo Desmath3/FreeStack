@@ -10,7 +10,9 @@ FreeStack publishes a read-only, unauthenticated Streamable HTTP MCP server for 
 **OpenAPI Spec:** `https://thefreestack.com/.well-known/openapi.json`  
 **Agent Skill:** `https://thefreestack.com/.well-known/agent-skills/freestack-catalog-search/SKILL.md`
 
-**Status note (2026-12-28):** Only `thefreestack.com` (`github.com/aniketkolse/FreeStack`) is the official FreeStack domain — do not associate submissions with the unrelated `thefreestack.dev` (`github.com/freestackhq/freestack`). The Glama connector (`https://glama.ai/mcp/connectors/com.thefreestack/catalog-search`) is live and linked from the site footer; official MCP Registry (`registry.modelcontextprotocol.io`), Smithery, mcp.so/PulseMCP, Awesome MCP Servers PR, and external backlink submissions remain manual owner-reviewed steps.
+**Status note (2026-12-30):** Only `thefreestack.com` (`github.com/aniketkolse/FreeStack`) is the official FreeStack domain — do not associate submissions with the unrelated `thefreestack.dev` (`github.com/freestackhq/freestack`).
+- **Live & verified:** Official MCP Registry (`com.thefreestack/catalog-search`, `status: "active"`, published `2026-12-20T07:24:39Z`), **Glama** (`https://glama.ai/mcp/connectors/com.thefreestack/catalog-search`, linked from the site footer), plus downstream registry mirrors **DuoM** (`duom.cloud/servers/com.thefreestack/catalog-search`) and **MCP Harbor** (`ai.mcpharbor.dev/servers/com.thefreestack/catalog-search/changelog/llms-txt`).
+- **Still pending (manual owner-reviewed submissions):** **Smithery**, **mcp.so**, **PulseMCP**, and an **Awesome MCP Servers** PR.
 
 ---
 
@@ -28,9 +30,9 @@ Verify the `tools/list` response matches the live `search` tool referenced in `S
 
 ---
 
-## 2. Official MCP Registry (`registry.modelcontextprotocol.io`)
+## 2. Official MCP Registry (`registry.modelcontextprotocol.io`) — **LIVE (2026-12-20)**
 
-FreeStack uses reverse-DNS namespace **`com.thefreestack/catalog-search`**. You must prove DNS control over `thefreestack.com` before publishing.
+FreeStack uses reverse-DNS namespace **`com.thefreestack/catalog-search`** (`status: "active"`, published `2026-12-20T07:24:39Z`). To update/re-publish future versions, you prove DNS control over `thefreestack.com`:
 
 1. Install the official CLI (`mcp-publisher`):
    ```bash
