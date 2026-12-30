@@ -62,7 +62,7 @@ Developers searching Google or GitHub for **free developer tools**, **free AI & 
 | **Zero Free-Trial Bait** | **`0` trial-only listings** — permanent free tiers, OSS & student perks only | Mixes expiring 7–30 day trials with free tiers |
 | **Credit Card Filter** | Explicit `No Card Required` (**`8,486`** tools) filter across the entire catalog | Hidden until after signup |
 | **Free AI & LLM APIs** | **`116`** AI models, inference APIs & frameworks filterable by modality & context window | Scattered across Gists & spreadsheets |
-| **MCP Servers Directory** | **`5,010`** MCP servers & official SDKs filterable by Official (`451` tagged / `456` collection incl. 5 featured), language & runtime | Unfilterable multi-MB README files |
+| **MCP Servers Directory** | **`5,010`** MCP servers & official SDKs filterable by Official (`452` tagged / `457` collection incl. 5 featured), language & runtime | Unfilterable multi-MB README files |
 | **Free Public APIs** | **`2,434`** APIs filterable by `no-api-key` (**`1,154`**) and `cors-enabled` (**`1,101`**) | Plain table with no multi-facet filtering |
 | **Programmatic & AI Feeds** | Static JSON catalog, `/api/quality-report`, `/llms.txt`, `/llms-full.txt`, `/.well-known/ai-catalog.json`, API catalog & MCP Server Card | Manual Markdown scraping |
 | **Privacy & Legal Clarity** | **0 cookies, 0 ad trackers** (cookieless Cloudflare Web Analytics only), self-hosted fonts & logos, [`TRADEMARKS.md`](./TRADEMARKS.md) | Third-party trackers or unclear licensing |
@@ -99,12 +99,12 @@ Jump directly into high-intent hubs on **[thefreestack.com/collections](https://
 | **📐 Free Embedding & Reranker APIs** | **`6`** | Verified free text embedding & reranker APIs for semantic search and RAG | [`/collections/free-embedding-apis`](https://thefreestack.com/collections/free-embedding-apis) |
 | **🔌 Free Public APIs (No API Key)** | **`1,154`** | Open REST & JSON APIs requiring zero signup, zero OAuth, and zero API keys | [`/collections/no-api-key-apis`](https://thefreestack.com/collections/no-api-key-apis) |
 | **🌐 Free CORS-Enabled Public APIs** | **`1,101`** | Browser-ready APIs callable directly via `fetch()` without a backend proxy | [`/collections/cors-enabled-apis`](https://thefreestack.com/collections/cors-enabled-apis) |
-| **⭐ Official MCP Servers** | **`456`** | `451` vendor-maintained (`official-implementation`) servers + `5` featured core listings, registry, inspector & 10 official SDKs | [`/collections/official-mcp-servers`](https://thefreestack.com/collections/official-mcp-servers) |
+| **⭐ Official MCP Servers** | **`457`** | `452` vendor-maintained (`official-implementation`) servers + `5` featured core listings, registry, inspector & 10 official SDKs | [`/collections/official-mcp-servers`](https://thefreestack.com/collections/official-mcp-servers) |
 | **🧠 Best Free MCP Servers** | **`5,010`** | The complete MCP catalog, filterable by official, language, runtime scope & OS | [`/collections/best-free-mcp-servers`](https://thefreestack.com/collections/best-free-mcp-servers) |
 | **🟦 TypeScript MCP Servers** | **`2,748`** | Open-source Node.js / `npx` MCP servers for Claude, Cursor, Windsurf & VS Code | [`/collections/typescript-mcp-servers`](https://thefreestack.com/collections/typescript-mcp-servers) |
 | **🐍 Python MCP Servers** | **`1,612`** | Open-source Python / FastMCP / `uvx` MCP servers | [`/collections/python-mcp-servers`](https://thefreestack.com/collections/python-mcp-servers) |
 | **💻 Local MCP Servers** | **`2,861`** | Privacy-first local `stdio` MCP servers for macOS, Linux & Windows | [`/collections/local-mcp-servers`](https://thefreestack.com/collections/local-mcp-servers) |
-| **☁️ Remote & Cloud MCP Servers** | **`2,608`** | Hosted, edge & SaaS-connected MCP servers (Streamable HTTP / SSE) | [`/collections/cloud-mcp-servers`](https://thefreestack.com/collections/cloud-mcp-servers) |
+| **☁️ Remote & Cloud MCP Servers** | **`2,609`** | Hosted, edge & SaaS-connected MCP servers (Streamable HTTP / SSE) | [`/collections/cloud-mcp-servers`](https://thefreestack.com/collections/cloud-mcp-servers) |
 | **🗄️ Free Databases (No Credit Card)** | **`124`** | Always-free PostgreSQL, SQLite edge, Redis, MongoDB, vector DBs & serverless BaaS | [`/collections/free-databases-no-card`](https://thefreestack.com/collections/free-databases-no-card) |
 | **🚀 Always-Free Cloud & Serverless** | **`107`** | Permanent free-tier static sites, edge workers, AI sandboxes & container hosting | [`/collections/always-free-cloud`](https://thefreestack.com/collections/always-free-cloud) |
 | **🎓 Student Dev Tools (No `.edu` Email)** | **`32`** | Student-friendly coding perks & learning resources accessible worldwide without `.edu` | [`/collections/student-no-edu`](https://thefreestack.com/collections/student-no-edu) |
@@ -126,7 +126,7 @@ Building AI agents, RAG pipelines, voice apps, or coding assistants without payi
 Connect **Claude Desktop, Claude Code, Cursor, Windsurf, Cline, VS Code**, and custom agents to real-world tools with FreeStack's **`5,010` Model Context Protocol (MCP) servers** ([browse all 5,010 MCP servers](https://thefreestack.com/category/mcp)) across `64` subcategories:
 
 - **Official MCP Core Ecosystem:** [Official MCP Registry](https://thefreestack.com/offer/official-mcp-registry), [Official MCP Inspector](https://thefreestack.com/offer/official-mcp-inspector), [Chrome DevTools MCP](https://thefreestack.com/offer/chrome-devtools-mcp-official), [GitHub MCP Server](https://thefreestack.com/offer/github-mcp-server), Playwright MCP, Context7, Cloudflare MCP, Supabase MCP, and **all 10 Official MCP SDKs** (TypeScript, Python, Go, Rust, Java, C#, Kotlin, Swift, PHP, Ruby).
-- **Zero Paywalled Listings:** Filtered to genuinely free and open-source MCP servers (excluding pay-per-call / paid-only endpoints), filterable by **Official (`451` tagged / `456` collection)**, **Language**, **Runtime Scope** (`local` stdio vs `cloud` Streamable HTTP/SSE), and **OS** (`macOS`, `Linux`, `Windows`).
+- **Zero Paywalled Listings:** Filtered to genuinely free and open-source MCP servers (excluding pay-per-call / paid-only endpoints), filterable by **Official (`452` tagged / `457` collection)**, **Language**, **Runtime Scope** (`local` stdio vs `cloud` Streamable HTTP/SSE), and **OS** (`macOS`, `Linux`, `Windows`).
 
 ---
 

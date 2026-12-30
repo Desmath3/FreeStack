@@ -14,8 +14,8 @@
     "pricing_model": "free_tier",
     "tags": [
       "mcp",
-      "official-mcp",
-      "remote-mcp",
+      "official-implementation",
+      "scope:cloud",
       "observability",
       "monitoring",
       "error-tracking",
@@ -25,12 +25,12 @@
       "ai-agents"
     ]
   },
-  "description": "Official Apache-2.0 hosted MCP server for LogBrew at https://logbrew.co/mcp over Streamable HTTP with OAuth (read and optional write scopes) or project read keys. Connects Claude Code, Codex, Cursor, Windsurf, Gemini CLI, OpenCode, and any MCP client to production errors, logs, traces, metrics, releases, and product analytics.",
+  "description": "Official hosted MCP server for LogBrew at https://logbrew.co/mcp over Streamable HTTP with OAuth (read and optional write scopes) or project read keys. Connects Claude Code, Codex, Cursor, Windsurf, Gemini CLI, OpenCode, and any MCP client to production errors, logs, traces, metrics, releases, and product analytics; the LogBrewCo/mcp repository is Apache-2.0.",
   "access": {
     "free_limits": [
       {
         "name": "Hosted MCP server access",
-        "value": "Included on Free tier (Apache-2.0)",
+        "value": "Included on Free tier",
         "period": "ongoing"
       },
       {

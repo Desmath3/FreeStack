@@ -16,7 +16,7 @@ export const STACK_BLUEPRINTS_COUNT = 29;
 export const HOME_CURATED_STACK_COUNTS = {
   noCreditCard: CATALOG_NO_CARD_OFFERS,
   freeLlmApis: 67,
-  officialMcpServers: 456,
+  officialMcpServers: 457,
   noApiKeyApis: 1_154,
   corsEnabledApis: 1_101,
   freeDatabasesNoCard: 124,
