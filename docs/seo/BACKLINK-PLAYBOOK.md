@@ -4,7 +4,7 @@
 
 ## Goal
 
-Earn honest, relevant backlinks to `https://thefreestack.com` so the catalog is discovered faster by search engines and AI crawlers, and so the `8,279 verified / 8,475 total` free-tier directory carries stronger authority signals. Every link must point to a real, indexable FreeStack page (homepage, a collection, a stack, or an offer) and every claim in outreach must match what is publicly verifiable on the site.
+Earn honest, relevant backlinks to `https://thefreestack.com` so the catalog is discovered faster by search engines and AI crawlers, and so the `8,350 verified / 8,547 total` free-tier directory carries stronger authority signals. Every link must point to a real, indexable FreeStack page (homepage, a collection, a stack, or an offer) and every claim in outreach must match what is publicly verifiable on the site.
 
 ## Non-negotiable constraints (from CONTRIBUTING.md + standing rules)
 
@@ -13,7 +13,7 @@ Earn honest, relevant backlinks to `https://thefreestack.com` so the catalog is 
 3. **Honest claims only**: never fabricate quotas, ratings, reviews, or generosity labels. Quote the verified free tier and card rule exactly as shown on the listing.
 4. **AGPL-3.0-only** codebase; do not imply any other license.
 5. **Zero cookies/trackers/accounts** on FreeStack; do not promise features the site does not have.
-6. **Do not name `freestack.co.uk` or `freestack.tools`** as FreeStack, and do not imply affiliation with them.
+6. **Do not name `thefreestack.dev` (`github.com/freestackhq/freestack`), `freestack.co.uk`, or `freestack.tools`** as FreeStack, and do not imply affiliation with them. The only official FreeStack domain is `thefreestack.com` (`github.com/aniketkolse/FreeStack`).
 7. **Do not run live IndexNow `--submit` or bulk link submissions** until the owner reviews this summary.
 
 ## Tiered target list
@@ -33,7 +33,7 @@ Earn honest, relevant backlinks to `https://thefreestack.com` so the catalog is 
 3. Submit FreeStack with:
    - Title: `The FreeStack — Verified Free Developer Tools & APIs`
    - URL: `https://thefreestack.com/`
-   - Description: keep it under ~25 words and factual, e.g. "Account-free directory of 8,279 verified free developer tools, AI APIs, MCP servers, and public APIs, with limits, credit-card rules, and official source citations."
+   - Description: keep it under ~25 words and factual, e.g. "Account-free directory of 8,350 verified free developer tools, AI APIs, MCP servers, and public APIs, with limits, credit-card rules, and official source citations."
    - Category: Developer Tools / Directories / APIs
 4. Record the submission URL and date in the outreach log (gitignored local file only — never commit URLs/credentials).
 
@@ -50,12 +50,39 @@ Earn honest, relevant backlinks to `https://thefreestack.com` so the catalog is 
    - Stacks: `https://thefreestack.com/stacks`
 5. Never ask for a reciprocal link or payment.
 
-## Tier C — provider "used in" stack mentions
+## Tier C — provider "used in" stack mentions & recently merged contributors
 
 When a FreeStack stack already features a provider (e.g. Supabase, Cloudflare, PostHog, Tailscale), a polite note to that provider's developer-relations or community email pointing at the stack page can earn a mention:
 
 - Example stack link: `https://thefreestack.com/stacks/full-stack-saas-mvp`
 - Copy the "Cite FreeStack" block from `/badge` for a ready-made citation snippet.
+
+### Recently merged contributor providers (drafts only — do not send without owner review)
+
+Natural "Listed on FreeStack" outreach candidates — each contributor voluntarily submitted a verified catalog listing and may want to embed `/badge/<slug>.svg` or link their listing in their README/docs (zero reciprocation required):
+
+| # | Provider / Listing | PR | FreeStack listing | Dynamic badge SVG |
+|---|--------------------|----|-------------------|-------------------|
+| 1 | Social Fetch MCP Server | #193 | `https://thefreestack.com/offer/socialfetch-mcp-server` | `/badge/socialfetch-mcp-server.svg` |
+| 2 | LogBrew (Free Plan + MCP) | #192 | `https://thefreestack.com/offer/logbrew-free-plan` | `/badge/logbrew-free-plan.svg` |
+| 3 | AkiTTY | #190 | `https://thefreestack.com/offer/akitty-macos-terminal` | `/badge/akitty-macos-terminal.svg` |
+| 4 | Vaneform Website Traffic API | #195 | `https://thefreestack.com/offer/vaneform-website-traffic-api` | `/badge/vaneform-website-traffic-api.svg` |
+| 5 | ViewTrace Camera Control Lab | #184 | `https://thefreestack.com/offer/viewtrace-camera-control-lab` | `/badge/viewtrace-camera-control-lab.svg` |
+| 6 | Agent Parts Directory API | #177 | `https://thefreestack.com/offer/agent-parts-directory-api` | `/badge/agent-parts-directory-api.svg` |
+| 7 | Equibles Financial Data API | #175 | `https://thefreestack.com/offer/equibles-financial-data-api` | `/badge/equibles-financial-data-api.svg` |
+| 8 | Zipline | #173 | `https://thefreestack.com/offer/zipline-github-actions-runners` | `/badge/zipline-github-actions-runners.svg` |
+| 9 | AIGov Core Local MCP Bridge | #172 | `https://thefreestack.com/offer/aigov-core-local-mcp-bridge` | `/badge/aigov-core-local-mcp-bridge.svg` |
+| 10 | Simafri VPS for Students | #171 | `https://thefreestack.com/offer/simafri-vps-for-students` | `/badge/simafri-vps-for-students.svg` |
+| 11 | BestDataAPI Cost Calculator | #170 | `https://thefreestack.com/offer/bestdataapi-cost-calculator` | `/badge/bestdataapi-cost-calculator.svg` |
+| 12 | MikroTik MCP | #166 | `https://thefreestack.com/offer/mikrotik-mcp` | `/badge/mikrotik-mcp.svg` |
+| 13 | Screenmint Screenshot and Video API | #165 | `https://thefreestack.com/offer/screenmint-screenshot-video-api` | `/badge/screenmint-screenshot-video-api.svg` |
+| 14 | VPN Builder | #164 | `https://thefreestack.com/offer/vpn-builder-desktop` | `/badge/vpn-builder-desktop.svg` |
+| 15 | Percentfolio PDF Evidence API | #162 | `https://thefreestack.com/offer/percentfolio-pdf-evidence-api` | `/badge/percentfolio-pdf-evidence-api.svg` |
+| 16 | Prism | #161 | `https://thefreestack.com/offer/prism-a11y-l10n-scanner` | `/badge/prism-a11y-l10n-scanner.svg` |
+| 17 | ReMynd | #51 | `https://thefreestack.com/offer/remynd` | `/badge/remynd.svg` |
+| 18 | Agnost AI | #47 | `https://thefreestack.com/offer/agnost-ai-agent-evals` | `/badge/agnost-ai-agent-evals.svg` |
+| 19 | TrueDraft CAD | #40 | `https://thefreestack.com/offer/truedraft-cad` | `/badge/truedraft-cad.svg` |
+| 20 | Kunavo AI API Error Diagnoser | #35 | `https://thefreestack.com/offer/kunavo-api-error-diagnoser` | `/badge/kunavo-api-error-diagnoser.svg` |
 
 ## Outreach message template
 
@@ -74,9 +101,9 @@ FreeStack could be a useful addition:
 
 https://thefreestack.com/collections/no-credit-card
 
-It covers 8,439 verified tools that require no credit card, with limits pulled
-directly from provider documentation. Feel free to link it if it's helpful — no
-reciprocation asked.
+It covers 8,487 listed tools that require no credit card (across 8,547 catalog
+entries, 8,350 verified), with limits pulled directly from provider
+documentation. Feel free to link it if it's helpful — no reciprocation asked.
 
 Best,
 [Your name]
@@ -118,7 +145,7 @@ Do not log email addresses or personal data in the repository.
 
 - Do not buy links or use link farms.
 - Do not submit to directories that require payment, affiliate tags, or reciprocal links.
-- Do not claim "8,279 verified" unless you have confirmed the current count from `src/lib/seo/catalogStats.ts` (it changes with catalog updates).
+- Do not claim "8,350 verified" unless you have confirmed the current count from `src/lib/seo/catalogStats.ts` (it changes with catalog updates).
 - Do not run live IndexNow submissions or bulk link posting until the owner reviews this summary.
 
 ## Success signals (owner-verifiable)

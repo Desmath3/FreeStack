@@ -186,7 +186,7 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
               Official Domain &amp; License
             </dt>
             <dd className="font-[var(--font-inter)] text-[12px] sm:text-[13.5px] text-ink/85 mt-0.5">
-              thefreestack.com · Open-source AGPL-3.0 (original code &amp; catalog metadata; third-party logos excluded).
+              thefreestack.com · Open-source AGPL-3.0 (original code &amp; catalog metadata; third-party logos excluded). thefreestack.com is the only official FreeStack domain; we are not affiliated with thefreestack.dev, freestack.co.uk, or freestack.tools.
             </dd>
           </div>
           <div className="bg-paper rounded-[12px] sm:rounded-[16px] p-3 sm:p-4">

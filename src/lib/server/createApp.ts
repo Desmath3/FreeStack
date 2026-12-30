@@ -563,19 +563,17 @@ export function createApp(options: CreateAppOptions) {
   // ever emitted in canonicals, robots.txt, sitemap, or discovery documents.
   // The request Host is never trusted for origin resolution (host-poisoning
   // defence), and the known legacy/www production hosts below 301 to the
-  // canonical origin instead of serving duplicate 200 copies. In production
-  // with no SITE_URL configured, validateSiteUrl defaults to the apex
-  // https://thefreestack.com, so legacy hosts collapse onto the apex.
+  // canonical origin instead of serving duplicate 200 copies.
+  // With no SITE_URL configured in production, validateSiteUrl defaults to
+  // the apex https://thefreestack.com. Unrelated third-party .dev domains
+  // (thefreestack.dev, freestack.dev) are intentionally excluded because
+  // thefreestack.com is the only official FreeStack domain.
   const NON_CANONICAL_PRODUCTION_HOSTS = new Set([
     'www.thefreestack.com',
     'freestack.ai.studio',
     'www.freestack.ai.studio',
     'freestack.io',
     'www.freestack.io',
-    'freestack.dev',
-    'www.freestack.dev',
-    'thefreestack.dev',
-    'www.thefreestack.dev',
   ]);
   const canonicalHost = (() => {
     try {

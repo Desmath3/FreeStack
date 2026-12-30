@@ -1836,10 +1836,6 @@ describe('On-Page SEO, SSR Crawlability & AI Visibility', () => {
         'www.freestack.ai.studio',
         'freestack.io',
         'www.freestack.io',
-        'freestack.dev',
-        'www.freestack.dev',
-        'thefreestack.dev',
-        'www.thefreestack.dev',
       ]) {
         const res = await fetch(`${baseUrl}/category/mcp/page/2?sort=name`, {
           headers: { 'X-Forwarded-Host': host },
@@ -1976,9 +1972,6 @@ describe('On-Page SEO, SSR Crawlability & AI Visibility', () => {
         'www.thefreestack.com',
         'freestack.ai.studio',
         'freestack.io',
-        'freestack.dev',
-        'thefreestack.dev',
-        'www.thefreestack.dev',
         'freestack.pages.dev',
       ]) {
         const handledLegacy = await pages404Middleware({

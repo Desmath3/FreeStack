@@ -10,6 +10,8 @@ FreeStack publishes a read-only, unauthenticated Streamable HTTP MCP server for 
 **OpenAPI Spec:** `https://thefreestack.com/.well-known/openapi.json`  
 **Agent Skill:** `https://thefreestack.com/.well-known/agent-skills/freestack-catalog-search/SKILL.md`
 
+**Status note (2026-12-28):** Only `thefreestack.com` (`github.com/aniketkolse/FreeStack`) is the official FreeStack domain — do not associate submissions with the unrelated `thefreestack.dev` (`github.com/freestackhq/freestack`). The Glama connector (`https://glama.ai/mcp/connectors/com.thefreestack/catalog-search`) is live and linked from the site footer; official MCP Registry (`registry.modelcontextprotocol.io`), Smithery, mcp.so/PulseMCP, Awesome MCP Servers PR, and external backlink submissions remain manual owner-reviewed steps.
+
 ---
 
 ## 1. Pre-submission verification (run locally)

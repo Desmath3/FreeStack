@@ -2,8 +2,13 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+import zlib from 'node:zlib';
 import { onRequest } from '../../../functions/_middleware.js';
 import { getSessionFunnelCounts, trackFunnelEvent } from '../analytics/funnel';
+import { loadCategoriesFromDisk, loadOffersFromDisk } from '../data/nodeLoader';
+import { SEO_COLLECTIONS } from '../seo/collections';
+import { ALTERNATIVE_HUBS, COMPARISON_HUBS, STACK_BLUEPRINTS } from '../seo/seoHubs';
+import { buildRouteSsrSnapshot } from './ssrSnapshot';
 
 test('index.html has clean UTF-8 em-dashes and prioritizes font preloads before favicons', () => {
   const html = fs.readFileSync(path.resolve(process.cwd(), 'index.html'), 'utf8');
@@ -136,4 +141,81 @@ test('SiteFooter uses descriptive anchor text for the public issue tracker link'
   );
   assert.match(footerSrc, /text:\s*'FreeStack GitHub Issues'/);
   assert.doesNotMatch(footerSrc, /issuesUrl\.replace/);
+});
+
+test('non-home SSR graph links every stack, alternative, and collection hub within HTML budgets', () => {
+  const categories = loadCategoriesFromDisk();
+  const offers = loadOffersFromDisk();
+  const offerBySlug = new Map(offers.map((o) => [o.identity.slug, o]));
+  const categoryBySlug = new Map(categories.map((c) => [c.slug, c]));
+  const categoryCounts = Object.fromEntries(
+    categories.map((c) => [
+      c.slug,
+      offers.filter((o) => o.classification.category === c.slug).length,
+    ])
+  );
+  const ctxBase = { categories, offers, offerBySlug, categoryBySlug, categoryCounts };
+
+  const targets = [
+    ...STACK_BLUEPRINTS.map((s) => `/stacks/${s.slug}`),
+    ...ALTERNATIVE_HUBS.map((a) => `/alternatives/${a.slug}`),
+    ...SEO_COLLECTIONS.map((c) => `/collections/${c.slug}`),
+  ];
+  const validHrefs = new Set([
+    ...targets,
+    ...COMPARISON_HUBS.map((c) => `/compare/${c.slug}`),
+  ]);
+  const routes = [
+    '/about',
+    '/collections',
+    '/categories',
+    '/learning',
+    '/students',
+    '/compare',
+    '/alternatives',
+    '/stacks',
+    '/methodology',
+    '/badge',
+    '/submit',
+    ...categories.map((c) => `/category/${c.slug}`),
+    ...SEO_COLLECTIONS.map((c) => `/collections/${c.slug}`),
+    ...ALTERNATIVE_HUBS.map((a) => `/alternatives/${a.slug}`),
+    ...COMPARISON_HUBS.map((c) => `/compare/${c.slug}`),
+    ...STACK_BLUEPRINTS.map((s) => `/stacks/${s.slug}`),
+  ];
+
+  const inlinks = new Map<string, number>(targets.map((t) => [t, 0]));
+  for (const route of routes) {
+    const html = buildRouteSsrSnapshot({ pathname: route, ...ctxBase });
+    const gzBytes = zlib.gzipSync(html).length;
+    assert.ok(gzBytes < 18 * 1024, `SSR snapshot too large on ${route}: ${gzBytes} B gz`);
+    const hrefs = new Set(
+      [...html.matchAll(/href="(\/(?:stacks|alternatives|collections|compare)\/[^"#?]+)"/g)].map(
+        (m) => m[1]
+      )
+    );
+    for (const href of hrefs) {
+      assert.ok(validHrefs.has(href), `Broken hub link on ${route}: ${href}`);
+      if (href !== route && inlinks.has(href)) {
+        inlinks.set(href, (inlinks.get(href) ?? 0) + 1);
+      }
+    }
+  }
+
+  for (const target of targets) {
+    const count = inlinks.get(target) ?? 0;
+    assert.ok(count >= 4, `Expected >= 4 non-home non-offer SSR inlinks for ${target}, got ${count}`);
+  }
+
+  // Spot-check one offer per category to verify the decision-hub section stays capped (<= 8 links).
+  for (const cat of categories) {
+    const sample = offers.find((o) => o.classification.category === cat.slug);
+    assert.ok(sample, `Missing sample offer for ${cat.slug}`);
+    const html = buildRouteSsrSnapshot({ pathname: `/offer/${sample.identity.slug}`, ...ctxBase });
+    const gzBytes = zlib.gzipSync(html).length;
+    assert.ok(gzBytes < 15 * 1024, `Offer SSR too large on ${sample.identity.slug}: ${gzBytes} B gz`);
+    const match = html.match(/<h2>Free Alternatives &amp; \$0 Stacks for [^<]+<\/h2>.*?<ul>(.*?)<\/ul>/);
+    const count = match ? (match[1].match(/<li/g) ?? []).length : 0;
+    assert.ok(count >= 1 && count <= 8, `Expected 1..8 hub links on ${sample.identity.slug}, got ${count}`);
+  }
 });

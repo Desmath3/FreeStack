@@ -28,6 +28,37 @@ const SITEMAP_URL = `${ORIGIN}/sitemap.xml`;
 const LOG_PATH = path.join(process.cwd(), 'docs', 'seo', 'gsc-inspection-log.jsonl');
 const ALERT_AFTER_DAYS = 14;
 
+/**
+ * North-star search-referrer share KPI (target: >= 15% of human Cloudflare RUM pageloads).
+ * Dec 20–28, 2026 baseline audit (thefreestack.com):
+ *   total = 1,005 | google = 26 | bing = 39 | internal = 275 | direct = 631 | other = 34
+ *   - google / total                  = 2.6%
+ *   - (google + bing) / total         = 6.5%  (Google 2.6% + Bing 3.9%)
+ *   - (google + bing) / (total - int) = 8.9%  (non-internal denominator: 730)
+ */
+const SEARCH_REFERRER_KPI_BASELINE = {
+  window: '2026-12-20..2026-12-28',
+  totalPageloads: 1005,
+  googlePageloads: 26,
+  bingPageloads: 39,
+  internalPageloads: 275,
+  directPageloads: 631,
+  targetPct: 15,
+} as const;
+
+function formatSearchReferrerKpiLine(): string {
+  const b = SEARCH_REFERRER_KPI_BASELINE;
+  const searchTotal = b.googlePageloads + b.bingPageloads;
+  const externalTotal = b.totalPageloads - b.internalPageloads;
+  const pct = (num: number, den: number) => ((num / den) * 100).toFixed(1);
+  return (
+    `search-referrer KPI (${b.window}, target >=${b.targetPct}%): ` +
+    `google/total=${pct(b.googlePageloads, b.totalPageloads)}% (${b.googlePageloads}/${b.totalPageloads}), ` +
+    `(google+bing)/total=${pct(searchTotal, b.totalPageloads)}% (${searchTotal}/${b.totalPageloads}; bing=${pct(b.bingPageloads, b.totalPageloads)}%), ` +
+    `(google+bing)/(total-internal)=${pct(searchTotal, externalTotal)}% (${searchTotal}/${externalTotal}; internal=${b.internalPageloads}, direct=${b.directPageloads})`
+  );
+}
+
 const WATCHLIST_PATHS = [
   '/badge',
   '/submit',
@@ -35,6 +66,21 @@ const WATCHLIST_PATHS = [
   '/methodology',
   '/reports/free-tier-state-2026',
   '/collections/free-llm-apis',
+  '/collections/no-credit-card',
+  '/collections/no-api-key-apis',
+  '/collections/cors-enabled-apis',
+  '/collections/official-mcp-servers',
+  '/collections/best-free-mcp-servers',
+  '/collections/typescript-mcp-servers',
+  '/collections/python-mcp-servers',
+  '/collections/local-mcp-servers',
+  '/collections/cloud-mcp-servers',
+  '/collections/free-databases-no-card',
+  '/collections/always-free-cloud',
+  '/collections/student-no-edu',
+  '/collections/free-image-generation-apis',
+  '/collections/free-audio-speech-apis',
+  '/collections/free-embedding-apis',
   '/alternatives',
   '/compare',
   '/stacks',
@@ -55,6 +101,30 @@ const WATCHLIST_PATHS = [
   '/alternatives/midjourney',
   '/alternatives/eu-alternatives',
   '/alternatives/lovable',
+  '/alternatives/canva',
+  '/alternatives/ms-office',
+  '/alternatives/vercel',
+  '/alternatives/railway',
+  '/alternatives/openai-api',
+  '/alternatives/google-analytics',
+  '/alternatives/replit',
+  '/alternatives/retool',
+  '/alternatives/elevenlabs',
+  '/alternatives/pinecone',
+  '/alternatives/sendgrid',
+  '/alternatives/google-maps-api',
+  '/alternatives/notion',
+  '/alternatives/figma',
+  '/alternatives/firebase',
+  '/alternatives/sentry',
+  '/alternatives/zapier',
+  '/alternatives/jira',
+  '/alternatives/mongodb',
+  '/alternatives/redis',
+  '/alternatives/airtable',
+  '/alternatives/slack',
+  '/alternatives/datadog',
+  '/alternatives/confluence',
   '/compare/cloudflare-pages-vs-vercel',
   '/compare/supabase-vs-neon',
   '/compare/supabase-vs-firebase',
@@ -232,6 +302,7 @@ function alertsFor(entries: LogEntry[]): string[] {
 }
 
 function printStatus(): void {
+  console.log(`[gsc-daily] ${formatSearchReferrerKpiLine()}`);
   const entries = readLog();
   if (entries.length === 0) {
     console.log('[gsc-daily] no inspection log yet — run without --status first.');
@@ -272,14 +343,34 @@ async function main(): Promise<void> {
     if (!res.ok) throw new Error(`Sitemap submit failed with HTTP ${res.status}`);
   }
 
+  fs.mkdirSync(path.dirname(LOG_PATH), { recursive: true });
+
   const newEntries: LogEntry[] = [];
   for (const p of [...new Set(WATCHLIST_PATHS)]) {
     const url = `${ORIGIN}${p}`;
-    const res = await fetch('https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', {
-      method: 'POST',
-      headers: { ...auth, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ inspectionUrl: url, siteUrl: SITE_URL, languageCode: 'en-US' }),
-    });
+    // Per-URL resilience (fixed 2026-12-30): a network-level failure here
+    // (socket reset/timeout -> "fetch failed") previously escaped the loop,
+    // aborted the whole run, and lost every inspection after it. Retry a few
+    // times with backoff, then skip just this URL — never abort the run.
+    let res: Response | null = null;
+    let lastErr = '';
+    for (let attempt = 1; attempt <= 3 && !res; attempt++) {
+      try {
+        res = await fetch('https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', {
+          method: 'POST',
+          headers: { ...auth, 'Content-Type': 'application/json' },
+          body: JSON.stringify({ inspectionUrl: url, siteUrl: SITE_URL, languageCode: 'en-US' }),
+          signal: AbortSignal.timeout(30_000),
+        });
+      } catch (err) {
+        lastErr = err instanceof Error ? err.message : String(err);
+        if (attempt < 3) await new Promise((r) => setTimeout(r, attempt * 2000));
+      }
+    }
+    if (!res) {
+      console.log(`[gsc-daily] inspect ${p} -> fetch failed after 3 attempts: ${lastErr}`);
+      continue;
+    }
     if (!res.ok) {
       console.log(`[gsc-daily] inspect ${p} -> HTTP ${res.status} ${(await res.text()).slice(0, 160)}`);
       continue;
@@ -311,17 +402,12 @@ async function main(): Promise<void> {
       indexed,
     };
     newEntries.push(entry);
+    // Flush incrementally so a later hard failure cannot lose earlier results.
+    fs.appendFileSync(LOG_PATH, JSON.stringify(entry) + '\n', 'utf-8');
     console.log(
       `[gsc-daily] ${indexed ? 'INDEXED' : 'not-indexed'} ${p} — ${entry.coverageState ?? 'unknown'} (last crawl ${entry.lastCrawlTime ?? 'never'})`,
     );
   }
-
-  fs.mkdirSync(path.dirname(LOG_PATH), { recursive: true });
-  fs.appendFileSync(
-    LOG_PATH,
-    newEntries.map((e) => JSON.stringify(e)).join('\n') + (newEntries.length ? '\n' : ''),
-    'utf-8',
-  );
   console.log(`[gsc-daily] logged ${newEntries.length} inspection(s) to docs/seo/gsc-inspection-log.jsonl`);
 
   const all = [...readLog(), ...newEntries];

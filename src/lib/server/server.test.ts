@@ -227,9 +227,6 @@ describe('FreeStack Server Security & API Hardening (Phase 2 & 6)', () => {
       'www.thefreestack.com',
       'freestack.ai.studio',
       'freestack.io',
-      'freestack.dev',
-      'thefreestack.dev',
-      'www.thefreestack.dev',
     ]) {
       const res = await fetch(`${baseUrl}/collections?x=1`, {
         redirect: 'manual',

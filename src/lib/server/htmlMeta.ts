@@ -336,6 +336,8 @@ export function resolveRouteMeta(
                   url: `${cleanSiteUrl}/`,
                   inLanguage: 'en',
                   description: spec.description,
+                  disambiguatingDescription:
+                    'Official FreeStack directory at thefreestack.com (github.com/aniketkolse/FreeStack). Independent open-source project; not affiliated with thefreestack.dev, freestack.co.uk, or freestack.tools.',
                   publisher: { '@id': `${cleanSiteUrl}/#organization` },
                 },
                 {
@@ -363,7 +365,7 @@ export function resolveRouteMeta(
                   description: BRAND_SHORT_DESCRIPTION,
                   email: EDITORIAL_POLICY.supportEmail,
                   disambiguatingDescription:
-                    'Independent, open-source, account-free directory of verified free developer tools, AI APIs, MCP servers, public APIs, cloud tiers, and student benefits, maintained in the open by the FreeStack project.',
+                    'Independent, open-source, account-free directory of verified free developer tools, AI APIs, MCP servers, public APIs, cloud tiers, and student benefits at thefreestack.com (github.com/aniketkolse/FreeStack). Not affiliated with thefreestack.dev, freestack.co.uk, or freestack.tools.',
                   founder: {
                     '@type': 'Person',
                     name: EDITORIAL_POLICY.namedEditor.name,
@@ -631,6 +633,8 @@ export function resolveRouteMeta(
                               '@id': `${cleanSiteUrl}/#organization`,
                               name: 'FreeStack',
                               url: `${cleanSiteUrl}/`,
+                              disambiguatingDescription:
+                                'Independent, open-source, account-free directory of verified free developer tools, AI APIs, MCP servers, public APIs, cloud tiers, and student benefits at thefreestack.com (github.com/aniketkolse/FreeStack). Not affiliated with thefreestack.dev, freestack.co.uk, or freestack.tools.',
                               logo: {
                                 '@type': 'ImageObject',
                                 url: `${cleanSiteUrl}/icon-512.png`,

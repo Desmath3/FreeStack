@@ -24,15 +24,13 @@ import http from 'node:http';
 import https from 'node:https';
 
 const CANONICAL_ORIGIN = 'https://thefreestack.com';
+// Unrelated third-party .dev domains (thefreestack.dev, freestack.dev) are not
+// owned by FreeStack and are intentionally excluded from legacy redirect checks.
 const LEGACY_HOSTS = [
   'freestack.ai.studio',
   'www.freestack.ai.studio',
   'freestack.io',
   'www.freestack.io',
-  'freestack.dev',
-  'www.freestack.dev',
-  'thefreestack.dev',
-  'www.thefreestack.dev',
 ];
 
 function argValue(name: string): string | undefined {

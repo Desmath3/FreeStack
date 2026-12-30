@@ -275,9 +275,9 @@ See [**DEPLOY.md**](./DEPLOY.md) for the exact Cloudflare Pages Git settings, `t
 | `npm run build:pages` | Builds the complete Cloudflare Pages static site (`dist-pages/`): `8,873` pre-rendered SEO HTML pages, static search index, 200 detail shards, `sitemap.xml`, `llms.txt`, `changelog.xml` & strict CSP `_headers` |
 | `npm run build` | Builds the local Node/Express production bundle (`dist/`, `dist-server/server.js`) & Brotli/Gzip companions |
 | `npm run start:prod` | Runs the compiled local Node server (`node dist-server/server.js`) |
-| `npm run verify` | Full release gate: `lint` + `test` (`210` tests) + `validate:data` (`8,547` offers) + `build` + `perf:check` |
+| `npm run verify` | Full release gate: `lint` + `test` (`211` tests) + `validate:data` (`8,547` offers) + `build` + `perf:check` |
 | `npm run lint` | Runs strict TypeScript compiler checks (`tsc --noEmit`) |
-| `npm test` | Executes unit, catalog parity, Cloudflare Pages shard, logo, SEO, AI visibility & server security tests (`210` tests) |
+| `npm test` | Executes unit, catalog parity, Cloudflare Pages shard, logo, SEO, AI visibility & server security tests (`211` tests) |
 | `npm run validate:data` | Validates all `8,547` offers against schema, HTTPS, provider-evidence & XSS/URL safety rules |
 | `npm run check:internal-links` | Verifies all `8,547` offer pages have internal SSR crawl paths with zero orphan pages |
 | `npm run perf:check` | Enforces JS (`<= 150 KB` gzip), CSS, font (`<= 100 KB`), bootstrap payload & logo (`<= 5 KB`) performance budgets |
@@ -308,7 +308,7 @@ Before opening a Pull Request:
 ## 🔒 Security, Performance, Privacy & Cloudflare Pages Edge Hosting
 
 - **Cloudflare Pages Global Edge Delivery (`dist-pages/`)**: Pre-renders all `8,873` canonical HTML pages with `FAQPage` + `BreadcrumbList` JSON-LD, zero-CLS inlined route data, `X-Robots-Tag` crawl controls, and 1-year immutable edge caching on `/assets/*`, `/logos/*`, and `/fonts/*` (`0` cold starts, unlimited free bandwidth).
-- **Automated Security Pipeline (4 GitHub Actions Workflows)**: Continuous `CI` (lint, `210` tests, catalog validation, orphan-link check, build, perf budgets, npm audit), **CodeQL Static Analysis**, **Gitleaks Secret Scanning**, and scheduled **Link Checks**.
+- **Automated Security Pipeline (4 GitHub Actions Workflows)**: Continuous `CI` (lint, `211` tests, catalog validation, orphan-link check, build, perf budgets, npm audit), **CodeQL Static Analysis**, **Gitleaks Secret Scanning**, and scheduled **Link Checks**.
 - **Strict Performance Budgets**: First-load JS within the enforced `< 150 KB` gzip budget, a compact home data bootstrap payload, `0` third-party network requests, and every provider logo in `public/logos/` kept strictly `<= 5 KB`.
 - **Zero Cookies, Zero Trackers & Zero-`unsafe-inline` CSP**: Variable fonts (`@fontsource-variable/*`) and all `1,963` logos (`/logos/*`) are self-hosted on-origin under a strict hash-based Content Security Policy (`default-src 'self'`, `script-src 'self'`, `img-src 'self' data: blob:`, `frame-ancestors 'none'`), `HSTS preload`, and `X-Frame-Options: DENY` enforced via generated `dist-pages/_headers`.
 - **Global Privacy Alignment**: Zero-PII architecture with self-service local storage inspector, one-click erasure, PDF portability export, and permanently enforced Global Privacy Control (`Sec-GPC: 1`) aligned with India DPDP Act 2023, US CCPA/CPRA & state laws, and EU/UK GDPR — visit [`/privacy`](https://thefreestack.com/privacy) and [`/privacy-requests`](https://thefreestack.com/privacy-requests). See [**DEPLOY.md**](./DEPLOY.md) and [**SECURITY.md**](./SECURITY.md).

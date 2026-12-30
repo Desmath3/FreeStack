@@ -33,13 +33,10 @@ const NON_CANONICAL_HOSTS = new Set([
   'www.freestack.ai.studio',
   'freestack.io',
   'www.freestack.io',
-  'freestack.dev',
-  'www.freestack.dev',
-  'thefreestack.dev',
-  'www.thefreestack.dev',
   // Default Pages subdomain: cannot be removed from the project, so 301 it
-  // to the apex — thefreestack.com is the only host that should serve content
-  // (analytics beacon is host-regex based and unaffected by this redirect).
+  // to the apex — thefreestack.com is the only owned/canonical host
+  // (unrelated third-party .dev domains such as thefreestack.dev and
+  // freestack.dev are intentionally excluded).
   'freestack.pages.dev',
 ]);
 
