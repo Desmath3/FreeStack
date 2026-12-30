@@ -1,0 +1,238 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "vaneform-website-traffic-api",
+    "name": "Vaneform Website Traffic API",
+    "slug": "vaneform-website-traffic-api",
+    "provider": "Vaneform",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "apis-integrations",
+    "subcategory": "Business",
+    "resource_type": "api",
+    "pricing_model": "free_credits",
+    "tags": [
+      "website-traffic",
+      "domain-data",
+      "rest-api",
+      "mcp",
+      "free-credits"
+    ]
+  },
+  "description": "Look up estimated website visits, traffic channels and domain registration data over REST or MCP. Compare up to three domains per request on the free plan.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Free API credits",
+        "value": 100,
+        "period": "per month"
+      },
+      {
+        "name": "Standard domain lookup",
+        "value": "1 credit",
+        "period": "per billable domain"
+      },
+      {
+        "name": "Bulk and TLD comparisons",
+        "value": "1 credit",
+        "period": "per billable domain"
+      },
+      {
+        "name": "Missing result",
+        "value": "0 credits",
+        "period": "per lookup"
+      },
+      {
+        "name": "Repeat lookup on the same account, domain and lookup type",
+        "value": "0 credits",
+        "period": "within 24 hours across REST and MCP"
+      },
+      {
+        "name": "Requests per key",
+        "value": 60,
+        "period": "per minute"
+      },
+      {
+        "name": "Requests per key",
+        "value": 5000,
+        "period": "per day"
+      },
+      {
+        "name": "Domains compared",
+        "value": 3,
+        "period": "per comparison"
+      },
+      {
+        "name": "Monthly traffic history",
+        "value": "3 months",
+        "period": "per Free API response"
+      }
+    ],
+    "requirements": {
+      "account_required": "required",
+      "card_required": "unknown",
+      "payment_method_notes": "The Free plan links to “Create free account”. The pricing page and API documentation leave the card requirement unspecified."
+    },
+    "validity": {
+      "type": "credit_based",
+      "duration": "Free credits reset each UTC month.",
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Keyword lookups and keyword rankings (include=search) require Pro."
+    ]
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": "Sign in to create or copy an API key for credit-based access."
+  },
+  "links": {
+    "official": "https://vaneform.com/",
+    "signup": "https://vaneform.com/sign-up",
+    "documentation": "https://vaneform.com/docs/api",
+    "pricing": "https://vaneform.com/pricing"
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "vaneform-plan-comparison",
+        "url": "https://vaneform.com/pricing",
+        "source_type": "official_pricing",
+        "checked_at": "2026-12-30"
+      },
+      {
+        "id": "vaneform-api-reference",
+        "url": "https://vaneform.com/docs/api",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-30"
+      },
+      {
+        "id": "vaneform-api-markdown",
+        "url": "https://vaneform.com/docs/api.md",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-30"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "vaneform-api-reference",
+        "field_path": "description",
+        "quote": "Read traffic estimates, registration, site profiles and rankings in one domain lookup.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "vaneform-api-markdown",
+        "field_path": "description",
+        "quote": "Check website traffic estimates, channels and domain registration with REST or MCP in Claude Code, Codex and Grok Bot.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "vaneform-api-reference",
+        "field_path": "access.free_limits",
+        "quote": "Free includes 100 credits a month and Pro 10,000, reset each UTC month.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "vaneform-api-reference",
+        "field_path": "access.free_limits",
+        "quote": "A domain lookup costs 1 credit; bulk and TLD compares cost 1 credit per domain.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "vaneform-api-reference",
+        "field_path": "access.free_limits",
+        "quote": "A missing result costs 0 credits.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "vaneform-api-reference",
+        "field_path": "access.free_limits",
+        "quote": "REST and MCP share a 24-hour receipt for the same account, domain and lookup type.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "vaneform-api-reference",
+        "field_path": "access.free_limits",
+        "quote": "24h repeat read $0 Same domain and lookup type across REST and MCP",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "vaneform-api-markdown",
+        "field_path": "access.free_limits",
+        "quote": "The standard key limits are 60 requests per minute and 5,000 per day.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "vaneform-api-reference",
+        "field_path": "access.free_limits",
+        "quote": "Compare up to 3 (Free) or 30 (Pro) domains side by side",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "vaneform-plan-comparison",
+        "field_path": "access.free_limits",
+        "quote": "10 signed-in web lookups/day, 100 credits/month, 4 recorded web months, 3 API months",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "vaneform-api-reference",
+        "field_path": "access.requirements.account_required",
+        "quote": "Choose “Get an API key” and sign in to create or copy your key.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "vaneform-plan-comparison",
+        "field_path": "access.requirements.card_required",
+        "quote": "Create free account",
+        "confidence": "high",
+        "notes": "The pricing table links to account creation and gives no payment-card requirement for Free. Card status remains unknown."
+      },
+      {
+        "source_id": "vaneform-api-reference",
+        "field_path": "access.restrictions",
+        "quote": "Keyword lookup and keyword rankings (include=search) are Pro.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "vaneform-api-reference",
+        "field_path": "eligibility.conditions",
+        "quote": "Choose “Get an API key” and sign in to create or copy your key.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "vaneform-api-reference",
+        "field_path": "access.validity",
+        "quote": "Free includes 100 credits a month and Pro 10,000, reset each UTC month.",
+        "confidence": "high",
+        "notes": null
+      }
+    ]
+  },
+  "verification": {
+    "status": "needs_review",
+    "last_verified_at": null,
+    "notes": "Submitted by the Vaneform team. Official pricing and API sources checked on 2026-12-30. Awaiting independent review."
+  },
+  "metadata": {
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "featured": false,
+    "contributor": "Vaneform (self-submission)",
+    "evidence_type": "pricing_doc"
+  }
+}
