@@ -797,6 +797,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'bestdataapi-cost-calculator',
     'zipline-github-actions-runners',
     'logbrew-free-plan',
+    'permitcore-free-license-key-generator',
   ],
 
   'security-networking': [

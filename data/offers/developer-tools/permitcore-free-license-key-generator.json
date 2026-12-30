@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0.0",
+  "identity": {
+    "id": "permitcore-free-license-key-generator",
+    "name": "PermitCore Free License Key Generator",
+    "slug": "permitcore-free-license-key-generator",
+    "provider": "PermitCore",
+    "logo_url": null
+  },
+  "classification": {
+    "category": "developer-tools",
+    "subcategory": "Testing & QA Frameworks",
+    "resource_type": "developer_tool",
+    "pricing_model": "completely_free",
+    "tags": [
+      "licensing",
+      "testing",
+      "random-generator",
+      "browser"
+    ]
+  },
+  "description": "Generate formatted random serial strings locally in the browser for software prototypes and QA fixtures, with optional prefix and CRC-32 checksum. Copy or export TXT or CSV.",
+  "access": {
+    "free_limits": [
+      {
+        "name": "Unique keys",
+        "value": "1,000 unique keys",
+        "period": "per batch"
+      },
+      {
+        "name": "Daily keys",
+        "value": null,
+        "period": "per day"
+      },
+      {
+        "name": "Total keys",
+        "value": null,
+        "period": null
+      }
+    ],
+    "requirements": {
+      "account_required": "not_required",
+      "card_required": "not_required",
+      "payment_method_notes": "The browser generator is free with no signup or checkout. The page separately states: The Free plan needs no credit card and has no time limit."
+    },
+    "validity": {
+      "type": "ongoing",
+      "duration": null,
+      "auto_renewal": null
+    },
+    "restrictions": [
+      "Generates random test or prototype serial strings, not issued licenses.",
+      "Does not produce keys for third-party products."
+    ]
+  },
+  "eligibility": {
+    "student_access": "unknown",
+    "regions": [],
+    "conditions": null
+  },
+  "links": {
+    "official": "https://permitcore.dev/tools/license-key-generator",
+    "signup": null,
+    "documentation": "https://permitcore.dev/tools/license-key-generator",
+    "pricing": null
+  },
+  "evidence": {
+    "sources": [
+      {
+        "id": "permitcore-license-key-generator-docs",
+        "url": "https://permitcore.dev/tools/license-key-generator",
+        "source_type": "official_docs",
+        "checked_at": "2026-12-30"
+      }
+    ],
+    "claims": [
+      {
+        "source_id": "permitcore-license-key-generator-docs",
+        "field_path": "classification.pricing_model",
+        "quote": "Generate valid-format license keys and serial keys free in your browser with no signup.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "permitcore-license-key-generator-docs",
+        "field_path": "access.requirements.account_required",
+        "quote": "Yes. It is free to use with no signup, and all keys are generated locally in your browser using the Web Crypto API.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "permitcore-license-key-generator-docs",
+        "field_path": "access.free_limits",
+        "quote": "Up to 1,000 unique keys per batch, which you can copy to the clipboard or download as TXT or CSV.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "permitcore-license-key-generator-docs",
+        "field_path": "access.free_limits",
+        "quote": "Up to 1,000 unique keys per batch, which you can copy to the clipboard or download as TXT or CSV.",
+        "confidence": "high",
+        "notes": "The cited page states only the per-batch cap; daily and total limits are unspecified."
+      },
+      {
+        "source_id": "permitcore-license-key-generator-docs",
+        "field_path": "access.requirements.card_required",
+        "quote": "The Free plan needs no credit card and has no time limit.",
+        "confidence": "high",
+        "notes": "This sentence refers to the separate PermitCore Free plan. The standalone generator is free with no signup or checkout."
+      },
+      {
+        "source_id": "permitcore-license-key-generator-docs",
+        "field_path": "access.restrictions",
+        "quote": "These keys are random strings, not issued licenses.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "permitcore-license-key-generator-docs",
+        "field_path": "access.restrictions",
+        "quote": "It does not produce keys for third-party products.",
+        "confidence": "high",
+        "notes": null
+      },
+      {
+        "source_id": "permitcore-license-key-generator-docs",
+        "field_path": "description",
+        "quote": "Keys are created locally in your browser with the Web Crypto random generator. Nothing is uploaded or stored.",
+        "confidence": "high",
+        "notes": null
+      }
+    ]
+  },
+  "verification": {
+    "status": "needs_review",
+    "last_verified_at": null,
+    "notes": "Self-submission by the PermitCore team (issue #189). Official generator page returned HTTP 200 on 2026-12-30; quoted evidence rechecked. The generator is distinct from PermitCore license issuance. Maintainer review requested."
+  },
+  "metadata": {
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "featured": false,
+    "contributor": null,
+    "evidence_type": "docs"
+  }
+}
