@@ -98,7 +98,7 @@ test('specific AI models and 3rd-party company integrations resolve to their exa
     '/logos/brand-melegaspace.webp'
   );
 
-  assert.equal(offers.filter((o) => o.classification.category === 'apis-integrations').length, 2434);
+  assert.equal(offers.filter((o) => o.classification.category === 'apis-integrations').length, 2435);
   const pdfEvidence = bySlug.get('percentfolio-pdf-evidence-api')!;
   assert.equal(pdfEvidence.classification.subcategory, 'Documents & Productivity');
   assert.equal(pdfEvidence.verification.status, 'verified');

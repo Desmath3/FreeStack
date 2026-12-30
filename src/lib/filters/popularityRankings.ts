@@ -285,6 +285,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'screenmint-screenshot-video-api',
     'equibles-financial-data-api',
     'agent-parts-directory-api',
+    'vaneform-website-traffic-api',
   ],
 
   'design-creative': [
