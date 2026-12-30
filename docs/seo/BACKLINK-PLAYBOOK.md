@@ -4,7 +4,7 @@
 
 ## Goal
 
-Earn honest, relevant backlinks to `https://thefreestack.com` so the catalog is discovered faster by search engines and AI crawlers, and so the `8,350 verified / 8,547 total` free-tier directory carries stronger authority signals. Every link must point to a real, indexable FreeStack page (homepage, a collection, a stack, or an offer) and every claim in outreach must match what is publicly verifiable on the site.
+Earn honest, relevant backlinks to `https://thefreestack.com` so the catalog is discovered faster by search engines and AI crawlers, and so the `8,350 verified / 8,548 total` free-tier directory carries stronger authority signals. Every link must point to a real, indexable FreeStack page (homepage, a collection, a stack, or an offer) and every claim in outreach must match what is publicly verifiable on the site.
 
 ## Non-negotiable constraints (from CONTRIBUTING.md + standing rules)
 
@@ -101,7 +101,7 @@ FreeStack could be a useful addition:
 
 https://thefreestack.com/collections/no-credit-card
 
-It covers 8,487 listed tools that require no credit card (across 8,547 catalog
+It covers 8,488 listed tools that require no credit card (across 8,548 catalog
 entries, 8,350 verified), with limits pulled directly from provider
 documentation. Feel free to link it if it's helpful — no reciprocation asked.
 
