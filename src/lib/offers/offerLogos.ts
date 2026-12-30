@@ -1106,6 +1106,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'appsmith-open-source-internal-tools': '/logos/brand-appsmith.svg',
   'tooljet-open-source-internal-tools': '/logos/brand-tooljet.webp',
   'repoready-repository-checklist': '/logos/repoready.svg',
+  'akitty-macos-terminal': '/logos/akitty.webp',
   'termexo-terminal-workbench': '/logos/termexo-terminal-workbench.svg',
   'nexus-shell-mac-ssh': '/logos/nexus-shell.png',
   'codingkit-docker-tutorial': '/logos/codingkit.svg',

@@ -20,7 +20,7 @@
   "evidenceTypeCounts": {
     "pricing_doc": 194,
     "docs": 1040,
-    "github_repo": 7254,
+    "github_repo": 7255,
     "other": 55
   },
   "llmStats": {
@@ -109,9 +109,9 @@
     {
       "slug": "developer-tools",
       "name": "Developer Tools",
-      "total": 152,
+      "total": 153,
       "verified": 152,
-      "needsReview": 0,
+      "needsReview": 1,
       "noCard": 133
     },
     {

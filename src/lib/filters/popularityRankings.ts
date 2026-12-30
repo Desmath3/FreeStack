@@ -783,6 +783,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'difftape-git-diff-animation',
     '1ndependence-supplier-csv-checker',
     'repoready-repository-checklist',
+    'akitty-macos-terminal',
     'termexo-terminal-workbench',
     'ax-engine-sglang-replay',
     'csv-import-guard',
