@@ -191,6 +191,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'mikrotik-mcp',
     'supaseo-mcp',
     'aigov-core-local-mcp-bridge',
+    'socialfetch-mcp-server',
   ],
 
   'apis-integrations': [
