@@ -452,7 +452,7 @@ export const SEO_COLLECTIONS: readonly SeoCollectionDefinition[] = [
     heroEyebrow: 'Remote & Cloud Agents',
     heroHeading: 'Cloud & Remote MCP Servers Directory',
     heroSummary:
-      'Browse 2,609 cloud-capable MCP servers designed to integrate AI assistants with remote SaaS APIs, cloud platforms, observability stacks, CRM tools, and hosted data sources.',
+      'Browse 2,610 cloud-capable MCP servers designed to integrate AI assistants with remote SaaS APIs, cloud platforms, observability stacks, CRM tools, and hosted data sources.',
     editorialIntro:
       'Cloud-scoped MCP servers bridge AI agents directly to hosted infrastructure, SaaS APIs, and team workflows without manual local runtime dependencies. Compare official and open-source cloud MCP servers across 20+ specialized subcategories.',
     apiQueryString: 'category=mcp&scope=cloud&sort=relevance',

@@ -123,18 +123,18 @@ test('specific AI models and 3rd-party company integrations resolve to their exa
   );
 });
 
-test('Developer Tools category contains 152 verified and 1 pending developer-tool offers across 11 subcategories with official brand logos', () => {
+test('Developer Tools category contains 154 verified strictly developer-tool offers across 11 subcategories with official brand logos', () => {
   const offers = loadOffersFromDisk();
   const devTools = offers.filter((o) => o.classification.category === 'developer-tools');
 
-  assert.equal(devTools.length, 153, `Expected 153 Developer Tools offers, found ${devTools.length}`);
+  assert.equal(devTools.length, 154, `Expected 154 verified Developer Tools offers, found ${devTools.length}`);
 
   const subcategories = new Set<string>();
   for (const offer of devTools) {
     assert.equal(
       offer.verification.status,
-      offer.identity.slug === 'logbrew-free-plan' ? 'needs_review' : 'verified',
-      `Unexpected status for ${offer.identity.slug}`
+      'verified',
+      `Developer tool ${offer.identity.slug} must be verified`
     );
     assert.equal(
       offer.classification.resource_type,

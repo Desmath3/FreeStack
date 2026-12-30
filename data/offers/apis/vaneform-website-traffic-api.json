@@ -224,9 +224,9 @@
     ]
   },
   "verification": {
-    "status": "needs_review",
-    "last_verified_at": null,
-    "notes": "Submitted by the Vaneform team. Official pricing and API sources checked on 2026-12-30. Awaiting independent review."
+    "status": "verified",
+    "last_verified_at": "2026-12-30",
+    "notes": "Maintainer live-verified 2026-12-30 across https://vaneform.com/pricing, https://vaneform.com/docs/api, and https://vaneform.com/docs/api.md (13/13 quotes matched verbatim; PR #195, closes #157). Card requirement remains unknown because official docs do not state it."
   },
   "metadata": {
     "created_at": "2026-12-30",

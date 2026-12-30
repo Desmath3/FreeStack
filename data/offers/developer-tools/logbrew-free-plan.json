@@ -161,13 +161,13 @@
     ]
   },
   "verification": {
-    "status": "needs_review",
-    "last_verified_at": null,
-    "notes": "Submitted by the LogBrew team on 2026-12-29 against live pricing and documentation pages; awaiting maintainer verification."
+    "status": "verified",
+    "last_verified_at": "2026-12-30",
+    "notes": "Maintainer live-verified 2026-12-30 across https://logbrew.co/en/pricing and https://docs.logbrew.co/guides/mcp (all quotes matched verbatim including pause-at-limit and no-card Free plan; PR #192)."
   },
   "metadata": {
     "created_at": "2026-12-29",
-    "updated_at": "2026-12-29",
+    "updated_at": "2026-12-30",
     "featured": false,
     "contributor": "furkanerday"
   }

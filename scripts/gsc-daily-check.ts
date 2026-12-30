@@ -128,6 +128,11 @@ const WATCHLIST_PATHS = [
   '/offer/equibles-financial-data-api',
   '/offer/agent-parts-directory-api',
   '/offer/viewtrace-camera-control-lab',
+  '/offer/vaneform-website-traffic-api',
+  '/offer/akitty-macos-terminal',
+  '/offer/logbrew-free-plan',
+  '/offer/logbrew-mcp-server',
+  '/offer/socialfetch-mcp-server',
 ] as const;
 
 interface LogEntry {
