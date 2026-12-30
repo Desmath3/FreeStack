@@ -191,6 +191,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'mikrotik-mcp',
     'supaseo-mcp',
     'aigov-core-local-mcp-bridge',
+    'logbrew-mcp-server',
   ],
 
   'apis-integrations': [
@@ -794,6 +795,7 @@ export const CATEGORY_POPULARITY_SEQUENCES: Record<CategorySlug, readonly string
     'prism-a11y-l10n-scanner',
     'bestdataapi-cost-calculator',
     'zipline-github-actions-runners',
+    'logbrew-free-plan',
   ],
 
   'security-networking': [

@@ -64,6 +64,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
 
   // MCP
   'aigov-core-local-mcp-bridge': '/logos/brand-aigov-core.png',
+  'logbrew-mcp-server': '/logos/brand-logbrew.png',
   'model-context-protocol-sdk': '/logos/mcp.svg',
   'official-mcp-registry': '/logos/mcp.svg',
   'official-mcp-inspector': '/logos/mcp.svg',
@@ -433,6 +434,7 @@ const SLUG_TO_LOGO_PATH: Record<string, string> = {
   'maxgrowth-ai-search-tools': '/logos/brand-maxgrowth.webp',
   'kunavo-api-error-diagnoser': '/logos/brand-kunavo.png',
   'agnost-ai-agent-evals': '/logos/brand-agnost-ai.png',
+  'logbrew-free-plan': '/logos/brand-logbrew.png',
   'amafloat-local-inference': '/logos/amafloat.webp',
   'binorytools-json-formatter': '/logos/binorytools.svg',
   'zen-workload-cli': '/logos/zen-workload-cli.svg',
