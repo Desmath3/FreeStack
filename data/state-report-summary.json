@@ -1,7 +1,7 @@
 {
   "totalOffers": 8548,
-  "verifiedCount": 8350,
-  "needsReviewCount": 198,
+  "verifiedCount": 8351,
+  "needsReviewCount": 197,
   "cardRequiredCounts": {
     "not_required": 8488,
     "required": 27,
@@ -110,8 +110,8 @@
       "slug": "developer-tools",
       "name": "Developer Tools",
       "total": 155,
-      "verified": 154,
-      "needsReview": 1,
+      "verified": 155,
+      "needsReview": 0,
       "noCard": 135
     },
     {

@@ -203,6 +203,7 @@ const WATCHLIST_PATHS = [
   '/offer/logbrew-free-plan',
   '/offer/logbrew-mcp-server',
   '/offer/socialfetch-mcp-server',
+  '/offer/permitcore-free-license-key-generator',
 ] as const;
 
 interface LogEntry {

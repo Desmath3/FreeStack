@@ -93,13 +93,6 @@
         "field_path": "access.free_limits",
         "quote": "Up to 1,000 unique keys per batch, which you can copy to the clipboard or download as TXT or CSV.",
         "confidence": "high",
-        "notes": null
-      },
-      {
-        "source_id": "permitcore-license-key-generator-docs",
-        "field_path": "access.free_limits",
-        "quote": "Up to 1,000 unique keys per batch, which you can copy to the clipboard or download as TXT or CSV.",
-        "confidence": "high",
         "notes": "The cited page states only the per-batch cap; daily and total limits are unspecified."
       },
       {
@@ -133,13 +126,13 @@
     ]
   },
   "verification": {
-    "status": "needs_review",
-    "last_verified_at": null,
-    "notes": "Self-submission by the PermitCore team (issue #189). Official generator page returned HTTP 200 on 2026-12-30; quoted evidence rechecked. The generator is distinct from PermitCore license issuance. Maintainer review requested."
+    "status": "verified",
+    "last_verified_at": "2026-12-31",
+    "notes": "Maintainer re-verified 2026-12-31 against https://permitcore.dev/tools/license-key-generator (HTTP 200) and https://permitcore.dev/favicon.svg (450 B, normalized byte match). All 7 quoted evidence claims verified verbatim on the live page; card_required note explicitly distinguishes the separate PermitCore Free plan sentence from the no-signup, no-checkout browser generator. Self-submission via PR #198 (refs #189) by the PermitCore team; duplicate free_limits claim deduplicated."
   },
   "metadata": {
     "created_at": "2026-12-30",
-    "updated_at": "2026-12-30",
+    "updated_at": "2026-12-31",
     "featured": false,
     "contributor": null,
     "evidence_type": "docs"

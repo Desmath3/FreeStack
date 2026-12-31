@@ -123,17 +123,19 @@ test('specific AI models and 3rd-party company integrations resolve to their exa
   );
 });
 
-test('Developer Tools category contains 154 verified strictly developer-tool offers across 11 subcategories with official brand logos', () => {
+test('Developer Tools category contains 155 verified strictly developer-tool offers across 11 subcategories with official brand logos', () => {
   const offers = loadOffersFromDisk();
   const devTools = offers.filter((o) => o.classification.category === 'developer-tools');
 
-  const verifiedDevTools = devTools.filter((o) => o.verification.status === 'verified');
-  const pendingDevTools = devTools.filter((o) => o.verification.status !== 'verified');
-  assert.equal(verifiedDevTools.length, 154, `Expected 154 verified Developer Tools offers, found ${verifiedDevTools.length}`);
-  assert.deepEqual(pendingDevTools.map((o) => [o.identity.slug, o.verification.status]), [['permitcore-free-license-key-generator', 'needs_review']]);
+  assert.equal(devTools.length, 155, `Expected 155 verified Developer Tools offers, found ${devTools.length}`);
 
   const subcategories = new Set<string>();
   for (const offer of devTools) {
+    assert.equal(
+      offer.verification.status,
+      'verified',
+      `Developer tool ${offer.identity.slug} must be verified`
+    );
     assert.equal(
       offer.classification.resource_type,
       'developer_tool',
